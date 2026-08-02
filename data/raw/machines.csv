@@ -1,0 +1,51 @@
+machine_id,machine_name,location,machine_type
+1,Machine_1,North Judithbury,CNC
+2,Machine_2,East Jill,Lathe
+3,Machine_3,New Roberttown,CNC
+4,Machine_4,East Jessetown,CNC
+5,Machine_5,Lake Debra,CNC
+4,Machine_6,Robinsonshire,Lathe
+7,Machine_7,Lisatown,CNC
+8,Machine_8,Lake Roberto,Drill
+9,Machine_9,Ericmouth,Press
+10,Machine_10,North Noahstad,CNC
+11,Machine_11,Cassandraton,Lathe
+12,Machine_12,Herrerafurt,Press
+13,Machine_13,New Kellystad,Lathe
+14,Machine_14,Lake Chad,Press
+15,Machine_15,Port Keith,Drill
+16,Machine_16,Port Jesseville,Press
+17,Machine_17,Ramirezstad,CNC
+18,Machine_18,West Michael,CNC
+19,Machine_19,Jacquelineland,Drill
+20,Machine_20,New Jessica,Press
+21,Machine_21,South Noah,Press
+22,Machine_22,Lake Mark,CNC
+23,Machine_23,East Lydiamouth,Lathe
+24,Machine_24,Adamsborough,CNC
+25,Machine_25,Jasonfort,CNC
+26,Machine_26,Wilkersonmouth,Drill
+27,Machine_27,West Donald,Press
+28,Machine_28,Juliechester,Press
+29,Machine_29,Coxberg,Press
+30,Machine_30,Daviston,CNC
+31,Machine_31,East Courtneychester,Lathe
+32,Machine_32,South Patrickmouth,Lathe
+33,Machine_33,Tashatown,Drill
+34,Machine_34,Lake Nicoleview,Lathe
+35,Machine_35,Danielchester,CNC
+36,Machine_36,South Aaron,CNC
+37,Machine_37,Teresaburgh,Drill
+38,Machine_38,Port Colleenhaven,Lathe
+39,Machine_39,East Nathaniel,Press
+40,Machine_40,New Stephanie,Drill
+41,Machine_41,New Mariotown,Drill
+42,Machine_42,West Natashaport,Lathe
+43,Machine_43,North John,Press
+44,Machine_44,North Jessicaland,Drill
+45,Machine_45,East Donna,Drill
+46,Machine_46,West Allison,Lathe
+47,Machine_47,Brandtside,CNC
+48,Machine_48,Lake Larry,CNC
+49,Machine_49,Samuelhaven,Lathe
+50,Machine_50,Martinezbury,Drill

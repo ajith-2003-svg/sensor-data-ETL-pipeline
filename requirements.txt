@@ -1,0 +1,9 @@
+pandas
+numpy
+faker
+python-dotenv
+sqlalchemy
+pymysql
+boto3
+pytest
+boto3
